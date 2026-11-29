@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-29T19:24:44+08:00",
+  "generatedAt": "2026-11-30T03:30:22+08:00",
   "stations": {
     "AgentRouter": {
       "status": "blocked",
       "note": "status 200 非JSON: <!doctype html> <meta charset=\"UTF-8\"> <",
-      "fails": 395,
+      "fails": 396,
       "models": [
         "claude-opus-4-8",
         "claude-opus-5",
@@ -13,36 +13,36 @@
         "gpt-5.6-sol"
       ],
       "modelsSrc": "",
-      "checkedAt": "2026-11-29T19:24:44+08:00",
+      "checkedAt": "2026-11-30T03:30:22+08:00",
       "lastOnlineAt": "2026-09-08T13:28:46+08:00"
     },
     "justwoker": {
       "status": "unreachable",
       "note": "TimeoutError",
-      "fails": 94,
+      "fails": 95,
       "models": [
         "claude-opus-4-8"
       ],
       "modelsSrc": "",
-      "checkedAt": "2026-11-29T19:24:44+08:00",
+      "checkedAt": "2026-11-30T03:30:22+08:00",
       "lastOnlineAt": "2026-11-02T09:44:40+08:00"
     },
     "GoRouter": {
       "status": "unreachable",
       "note": "TimeoutError",
-      "fails": 132,
+      "fails": 133,
       "models": null,
       "modelsSrc": "",
-      "checkedAt": "2026-11-29T19:24:44+08:00",
+      "checkedAt": "2026-11-30T03:30:22+08:00",
       "lastOnlineAt": "2026-10-25T13:11:59+08:00"
     },
     "tabiai": {
       "status": "unreachable",
       "note": "HTTP 525",
-      "fails": 315,
+      "fails": 316,
       "models": null,
       "modelsSrc": "",
-      "checkedAt": "2026-11-29T19:24:44+08:00",
+      "checkedAt": "2026-11-30T03:30:22+08:00",
       "lastOnlineAt": "2026-09-20T14:55:18+08:00"
     },
     "KKtoken": {
@@ -51,8 +51,8 @@
       "fails": 0,
       "models": null,
       "modelsSrc": "",
-      "checkedAt": "2026-11-29T19:24:44+08:00",
-      "lastOnlineAt": "2026-11-29T19:24:44+08:00"
+      "checkedAt": "2026-11-30T03:30:22+08:00",
+      "lastOnlineAt": "2026-11-30T03:30:22+08:00"
     },
     "Seekai": {
       "status": "online",
@@ -62,8 +62,8 @@
         "glm-5.3-flash"
       ],
       "modelsSrc": "",
-      "checkedAt": "2026-11-29T19:24:44+08:00",
-      "lastOnlineAt": "2026-11-29T19:24:44+08:00"
+      "checkedAt": "2026-11-30T03:30:22+08:00",
+      "lastOnlineAt": "2026-11-30T03:30:22+08:00"
     },
     "哈基米": {
       "status": "online",
@@ -81,6 +81,9 @@
         "[premium]gemini-3.7-flash",
         "[premium]gemini-3.8-flash",
         "[premium]gemini-4-argon",
+        "[premium]gemini-4-carbon",
+        "[premium]gemini-4-hydrogen",
+        "[premium]gemini-4-neon",
         "[官B]claude-opus-4-1-20250805",
         "[官B]claude-opus-4-1-20250805-thinking",
         "[官B]claude-opus-4-20250514",
@@ -291,7 +294,14 @@
         "deepseek-v4-flash",
         "deepseek-v4-pro",
         "deepseek-v4.1-flash",
-        "gemini-3.1-pro-preview",
+        "gemini-2.5-flash",
+        "gemini-2.5-flash-lite",
+        "gemini-2.5-pro",
+        "gemini-3-flash-preview",
+        "gemini-3.5-flash",
+        "gemini-3.5-flash-lite",
+        "gemini-3.6-flash",
+        "gemini-3.8-flash",
         "gemini-nano-banana-2.1-c",
         "glm-5.1",
         "glm-5.2",
@@ -338,8 +348,8 @@
         "qwen3.7-text-rerank"
       ],
       "modelsSrc": "public-pricing",
-      "checkedAt": "2026-11-29T19:24:44+08:00",
-      "lastOnlineAt": "2026-11-29T19:24:44+08:00"
+      "checkedAt": "2026-11-30T03:30:22+08:00",
+      "lastOnlineAt": "2026-11-30T03:30:22+08:00"
     }
   }
 }
