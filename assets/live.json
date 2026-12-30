@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-30T15:06:58+08:00",
+  "generatedAt": "2026-12-30T23:04:16+08:00",
   "stations": {
     "AgentRouter": {
       "status": "blocked",
       "note": "status 200 非JSON: <!doctype html> <meta charset=\"UTF-8\"> <",
-      "fails": 486,
+      "fails": 487,
       "models": [
         "claude-opus-4-8",
         "claude-opus-5",
@@ -13,56 +13,56 @@
         "gpt-5.6-sol"
       ],
       "modelsSrc": "",
-      "checkedAt": "2026-12-30T15:06:58+08:00",
+      "checkedAt": "2026-12-30T23:04:16+08:00",
       "lastOnlineAt": "2026-09-08T13:28:46+08:00"
     },
     "justwoker": {
       "status": "online",
-      "note": "",
+      "note": "沿用 2026-12-30T15:06:58+08:00 的在线记录",
       "fails": 0,
       "models": [
         "claude-opus-4-8"
       ],
       "modelsSrc": "",
-      "checkedAt": "2026-12-30T15:06:58+08:00",
+      "checkedAt": "2026-12-30T23:04:16+08:00",
       "lastOnlineAt": "2026-12-30T15:06:58+08:00"
     },
     "GoRouter": {
       "status": "unreachable",
       "note": "TimeoutError",
-      "fails": 223,
+      "fails": 224,
       "models": null,
       "modelsSrc": "",
-      "checkedAt": "2026-12-30T15:06:58+08:00",
+      "checkedAt": "2026-12-30T23:04:16+08:00",
       "lastOnlineAt": "2026-10-25T13:11:59+08:00"
     },
     "tabiai": {
       "status": "unreachable",
       "note": "HTTP 404",
-      "fails": 406,
+      "fails": 407,
       "models": null,
       "modelsSrc": "",
-      "checkedAt": "2026-12-30T15:06:58+08:00",
+      "checkedAt": "2026-12-30T23:04:16+08:00",
       "lastOnlineAt": "2026-09-20T14:55:18+08:00"
     },
     "KKtoken": {
       "status": "unreachable",
       "note": "HTTP 525",
-      "fails": 23,
+      "fails": 24,
       "models": null,
       "modelsSrc": "",
-      "checkedAt": "2026-12-30T15:06:58+08:00",
+      "checkedAt": "2026-12-30T23:04:16+08:00",
       "lastOnlineAt": "2026-12-24T10:59:25+08:00"
     },
     "Seekai": {
       "status": "unreachable",
       "note": "HTTP 526",
-      "fails": 63,
+      "fails": 64,
       "models": [
         "glm-5.3-flash"
       ],
       "modelsSrc": "",
-      "checkedAt": "2026-12-30T15:06:58+08:00",
+      "checkedAt": "2026-12-30T23:04:16+08:00",
       "lastOnlineAt": "2026-12-13T16:06:58+08:00"
     },
     "哈基米": {
@@ -195,10 +195,6 @@
         "[满血H]gemini-4-carbon",
         "[满血H]gemini-4-hydrogen",
         "[满血H]gemini-4-neon",
-        "[满血I]gemini-4-carbon",
-        "[满血I]gemini-4-hydrogen",
-        "[满血I]gemini-4-neon",
-        "[满血I]gemini-helium",
         "[特价C]claude-fable-5",
         "[特价C]claude-fable-5-1",
         "[特价C]claude-fable-5-2",
@@ -362,8 +358,8 @@
         "qwen3.7-text-rerank"
       ],
       "modelsSrc": "public-pricing",
-      "checkedAt": "2026-12-30T15:06:58+08:00",
-      "lastOnlineAt": "2026-12-30T15:06:58+08:00"
+      "checkedAt": "2026-12-30T23:04:16+08:00",
+      "lastOnlineAt": "2026-12-30T23:04:16+08:00"
     }
   }
 }
